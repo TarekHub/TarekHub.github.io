@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Academic Homepage">
+    <meta name="keywords" content="Computer Science, PhD Student, Research, Machine Learning, Robotics">
+    <meta name="author" content="Anonymous">
+    <meta property="og:title" content="Academic Homepage - PhD Student">
+    <meta property="og:description" content="Research in computer science and related fields.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="#">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:creator" content="@anonymous">
+    <title>Academic Homepage</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="top" onload="setLanguage('fr')">
+    <button class="toggle-publications" onclick="setLanguage('en')">English</button>
+    <button class="toggle-publications" onclick="setLanguage('fr')">Français</button>
+    <header>
+        <div class="header-content">
+            <h1>
+                <span class="first-name">Tarek</span>
+                Boufar
+            </h1>
+
+            <p data-i18n="role"></p>
+
+            <div class="social-links-header">
+                <a href="https://www.linkedin.com/in/tarek-boufar"><i class="fab fa-linkedin-in"></i></i>LinkedIn</a>
+                <a href="https://github.com/TarekHub"><i class="fab fa-github"></i>GitHub</a>
+                <a href="mailto:tarek.boufar@univ-littoral.fr"><i class="fas fa-envelope"></i>Email</a>
+            </div>
+        </div>
+        <div class="header-image">
+            <img src="images/profile.jpg" alt="Profile Photo">
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <p data-i18n="about"></p>
+        </section>
+
+        <section id="publications-section">
+            <h2>Publications</h2>
+            <div id="publications-container"></div>
+        </section>
+
+        <section id="posters-section">
+            <h2>Posters</h2>
+            <div id="posters-container"></div>
+        </section>
+
+        <section id="teaching-section">
+            <h2>Teaching</h2>
+            <div id="teaching-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Last updated: [Septembre 2025].</p>
+    </footer>
+
+    <div id="imageModal" class="modal">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>

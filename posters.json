@@ -1,0 +1,16 @@
+{
+  "posters": [
+    {
+      "title": "A2U",
+      "year": "2024",
+      "file": "posters/poster_1e.pdf",
+      "preview": "posters/poster_1e.jpg"
+    },
+    {
+      "title": "Journée Doctorants",
+      "year": "2025",
+      "file": "posters/poster_2e.pdf",
+      "preview": "posters/poster_2e.jpg"
+    }
+  ]
+}

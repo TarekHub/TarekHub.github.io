@@ -1,0 +1,27 @@
+{
+  "teaching": [
+    {
+      "module": "Traitement automatique de données sur tableur (Excel)",
+      "year": "2024-2025",
+      "chapters": [
+        "Environnement",
+        "Affichage, Déplacements et Sélections",
+        "Saisie des données",
+        "Feuilles",
+        "Zones nommées",
+        "Calculs",
+        "Mise en forme conditionnelles",
+        "Tableaux de données",
+        "Tri",
+        "Filtres",
+        "Tableau Croisé Dynamique (TCD)"
+      ],
+      "resources": [
+        {
+          "label": "Cours PDF",
+          "link": "teaching/cours_tableurs.pdf"
+        }
+      ]
+    }
+  ]
+}
